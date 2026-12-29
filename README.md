@@ -10,7 +10,7 @@ Sou interessada em **tecnologia, educação e desenvolvimento de projetos**, esp
 
 ## Sobre mim
 
-* Graduanda de Engenharia de Computação - UFG
+* Formada em Engenharia de Computação - UFG
 * Interessada em desenvolvimento e tecnologia
 * Atuação com projetos educacionais
 * Interesse em automação e sistemas embarcados
